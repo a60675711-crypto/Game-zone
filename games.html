@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>انتخاب بازی</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:tahoma;
+}
+
+
+body{
+
+min-height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1511512578047-dfb367046420");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+
+}
+
+
+
+h1{
+
+text-align:center;
+
+padding:40px;
+
+font-size:45px;
+
+text-shadow:0 0 25px cyan;
+
+}
+
+
+
+.games{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:25px;
+
+padding:20px;
+
+}
+
+
+
+.card{
+
+width:250px;
+
+height:220px;
+
+background:rgba(255,255,255,.12);
+
+border:2px solid cyan;
+
+border-radius:25px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+backdrop-filter:blur(10px);
+
+transition:.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 30px cyan;
+
+}
+
+
+
+button{
+
+margin-top:20px;
+
+padding:12px 35px;
+
+border:none;
+
+border-radius:30px;
+
+background:#00c6ff;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<h1>🎮 انتخاب بازی</h1>
+
+
+<div class="games">
+
+
+<div class="card">
+
+🔫 شوتر
+
+<button onclick="openGame('shooter.html')">
+شروع بازی
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+🚗 رانندگی
+
+<button onclick="openGame('car.html')">
+شروع بازی
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+🧠 فکری
+
+<button onclick="openGame('puzzle.html')">
+شروع بازی
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+⚔️ جنگی
+
+<button onclick="openGame('war.html')">
+شروع بازی
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+🐍 کلاسیک
+
+<button onclick="openGame('classic.html')">
+شروع بازی
+</button>
+
+</div>
+
+
+
+</div>
+
+
+
+<script>
+
+function openGame(page){
+
+window.location.href=page;
+
+}
+
+</script>
+
+
+</body>
+
+</html>
